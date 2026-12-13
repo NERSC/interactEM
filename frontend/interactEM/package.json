@@ -68,7 +68,7 @@
     "json-schema-to-typescript": "~15.0.4",
     "path": "^0.12.7",
     "playwright": "^1.65.1",
-    "rollup-plugin-visualizer": "^6.0.5",
+    "rollup-plugin-visualizer": "^7.3.0",
     "ts-morph": "^28.0.0",
     "tsx": "^4.23.15",
     "typescript": "~6.0.3",
