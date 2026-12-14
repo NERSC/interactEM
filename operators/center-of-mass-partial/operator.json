@@ -21,19 +21,11 @@
   ],
   "parameters": [
     {
-      "name": "crop_to_x",
-      "label": "Crop To X",
+      "name": "crop_to",
+      "label": "Crop To",
       "type": "int",
       "default": "255",
-      "description": "X-coordinate to crop to",
-      "required": false
-    },
-    {
-      "name": "crop_to_y",
-      "label": "Crop To Y",
-      "type": "int",
-      "default": "255",
-      "description": "Y-coordinate to crop to",
+      "description": "Radius of the circular region to crop around the initial center for center of mass calculation",
       "required": false
     },
     {
