@@ -19,6 +19,10 @@ export type AgentCreateEvent = {
    */
   num_nodes: number
   /**
+   * Gpus Per Node
+   */
+  gpus_per_node?: number | null
+  /**
    * Extra
    */
   extra?: {
@@ -952,6 +956,16 @@ export type ValidationError = {
    * Error Type
    */
   type: string
+  /**
+   * Input
+   */
+  input?: unknown
+  /**
+   * Context
+   */
+  ctx?: {
+    [key: string]: unknown
+  }
 }
 
 export type LoginLoginAccessTokenData = {
