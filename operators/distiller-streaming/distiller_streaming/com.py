@@ -5,7 +5,7 @@ from distiller_streaming.models import BatchedFrames
 
 def com_sparse(
     batch: BatchedFrames,
-    crop_to: tuple[int, int] | None = None,
+    crop_to: int | None = None,
     init_center: tuple[int, int] | None = None,
     replace_nans: bool = True,
 ):

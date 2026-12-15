@@ -23,14 +23,10 @@ def com_partial(
     if init_center_x is not None and init_center_y is not None:
         center = (init_center_x, init_center_y)
 
-    crop = None
-    crop_to_x = parameters.get("crop_to_x")
-    crop_to_y = parameters.get("crop_to_y")
-    if crop_to_x is not None and crop_to_y is not None:
-        crop = (crop_to_x, crop_to_y)
+    crop_to = parameters.get("crop_to")
 
     batch = BatchedFrames.from_bytes_message(inputs)
-    com = com_sparse(batch, init_center=center, crop_to=crop, replace_nans=False)
+    com = com_sparse(batch, init_center=center, crop_to=crop_to, replace_nans=False)
 
     return COMPartial(header=batch.header, array=com).to_bytes_message()
 
@@ -49,8 +45,7 @@ def profile_com_partial():
         parameters = {
             "init_center_x": 255,
             "init_center_y": 255,
-            "crop_to_x": 128,
-            "crop_to_y": 128,
+            "crop_to": 128,
         }
 
         ret = com_partial(inputs, parameters)
